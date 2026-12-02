@@ -80,3 +80,8 @@ openscad --backend=manifold --render -D show_ghosts=true -D solid_ghosts=true --
 6. Feed the camera cable through the cradle and the sill hole, seat the camera in the tube, fit the cap, then glue the tube into the cradle at the tilt you want.
 
 ![Front three-quarter view of the terminal: beige case with a rounded screen hood, dark screen surround, orange bezel buttons and a webcam on the sill, above a wedge-shaped keyboard deck on a dark plinth](images/hero.png)
+
+## Imaginary render
+An AI-generated image of the terminal in a lived-in setting. It isn't rendered from `terminal.scad`, so the details don't match the model.
+
+![Imagined scene of a weathered retro terminal with a green-text CRT-style screen and a wedge keyboard deck, in a cramped, rusty metal bunk room](images/imaginary-render.jpg)
